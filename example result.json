@@ -1,0 +1,138 @@
+[
+    {
+        "text": "Căn cứ theo quy định tại Khoản 3 Điều 1 Nghị định số 100/2019/NĐ-CP quy định về xử phạt vi phạm hành chính.",
+        "predict": [
+            {
+                "pretrained model": "phobert",
+                "predict": [
+                    [
+                        "Khoản 3 Điều 1 Nghị_định số 100/2019 / NĐ-CP",
+                        "VBPL",
+                        0.9976102709770203
+                    ]
+                ]
+            },
+            {
+                "pretrained model": "phobert-crf",
+                "predict": [
+                    [
+                        "Khoản 3 Điều 1 Nghị_định số 100/2019 / NĐ-CP",
+                        "VBPL"
+                    ]
+                ]
+            }
+        ]
+    },
+    {
+        "text": "Hồ sơ nộp tại Ủy ban nhân dân xã Đồng Văn vào giờ hành chính.",
+        "predict": [
+            {
+                "pretrained model": "phobert",
+                "predict": [
+                    [
+                        "Uỷ_ban_nhân_dân",
+                        "CQ",
+                        0.9997896552085876
+                    ]
+                ]
+            },
+            {
+                "pretrained model": "phobert-crf",
+                "predict": [
+                    [
+                        "Uỷ_ban_nhân_dân xã Đồng_Văn",
+                        "CQ"
+                    ]
+                ]
+            }
+        ]
+    },
+    {
+        "text": "Căn cứ Luật Đất đai 2013 và Nghị định 43/2014/NĐ-CP về cấp giấy chứng nhận.",
+        "predict": [
+            {
+                "pretrained model": "phobert",
+                "predict": [
+                    [
+                        "Luật Đất_đai 2013",
+                        "VBPL",
+                        0.9996756911277771
+                    ],
+                    [
+                        "Nghị_định 43/2014/NĐ-CP",
+                        "VBPL",
+                        0.9995524287223816
+                    ]
+                ]
+            },
+            {
+                "pretrained model": "phobert-crf",
+                "predict": [
+                    [
+                        "Luật Đất_đai 2013",
+                        "VBPL"
+                    ],
+                    [
+                        "Nghị_định 43/2014/NĐ-CP",
+                        "VBPL"
+                    ]
+                ]
+            }
+        ]
+    },
+    {
+        "text": "Công dân Nguyễn Văn A đại diện cho Công ty TNHH Xây dựng B.",
+        "predict": [
+            {
+                "pretrained model": "phobert",
+                "predict": []
+            },
+            {
+                "pretrained model": "phobert-crf",
+                "predict": []
+            }
+        ]
+    },
+    {
+        "text": "Quyết định của Sở Tài nguyên và Môi trường (TN&MT) về việc xả thải.",
+        "predict": [
+            {
+                "pretrained model": "phobert",
+                "predict": []
+            },
+            {
+                "pretrained model": "phobert-crf",
+                "predict": []
+            }
+        ]
+    },
+    {
+        "text": "Văn bản số 123/BC-UBND ngày 15/10/2023 của Ủy ban nhân dân tỉnh.",
+        "predict": [
+            {
+                "pretrained model": "phobert",
+                "predict": [
+                    [
+                        "BC-UBND",
+                        "VBPL",
+                        0.7735565900802612
+                    ],
+                    [
+                        "Uỷ_ban_nhân_dân",
+                        "CQ",
+                        0.9997634291648865
+                    ]
+                ]
+            },
+            {
+                "pretrained model": "phobert-crf",
+                "predict": [
+                    [
+                        "Uỷ_ban_nhân_dân tỉnh",
+                        "CQ"
+                    ]
+                ]
+            }
+        ]
+    }
+]
