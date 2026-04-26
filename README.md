@@ -28,6 +28,7 @@ This project implements and compares two approaches:
 |----------|-------------|
 | **NER CRF** | A traditional model based on Conditional Random Field with hand-crafted features |
 | **NER BERT** | A deep learning model based on the Transformer architecture (BERT), fine-tuned for NER |
+| **NER BERT-CRF** | A deep learning model combining the Transformer Architecture (BERT) and CRF, refined for NER. |
 
 ---
 
